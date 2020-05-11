@@ -1,4 +1,20 @@
-Welcome to the TaskManager wiki!
+### Quick Access：
+```  Java
+allprojects {
+    repositories {
+        maven {
+            url 'https://dl.bintray.com/iqiyi-shanghai/aar/'
+        }
+        google()
+        jcenter()
+        mavenCentral()
+    }
+}
+
+```
+
+
+
 API
 * [TaskManagerConfig](https://github.com/iqiyi/TaskManager/wiki/TaskManagerConfig)
 * [Task](https://github.com/iqiyi/TaskManager/wiki/Task)
