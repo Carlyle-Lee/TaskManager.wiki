@@ -1,4 +1,5 @@
 ### Quick Access：
+*We are now trying to release to jcenter. Right now you may access from bintray*
 ```  Java
 allprojects {
     repositories {
@@ -15,7 +16,8 @@ allprojects {
 
 
 
-API
+### API
+
 * [TaskManagerConfig](https://github.com/iqiyi/TaskManager/wiki/TaskManagerConfig)
 * [Task](https://github.com/iqiyi/TaskManager/wiki/Task)
 * [EventTask](https://github.com/iqiyi/TaskManager/wiki/EventTask)
