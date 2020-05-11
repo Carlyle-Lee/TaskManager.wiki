@@ -1,10 +1,10 @@
 ***public EventTask registerEvents(int ... ids)***  
-Register to watch some global events. Event ids should be unique in current process.
+Register to watch some global events. Event ids should be unique in current process.  
 注册监听全局事件。 事件id 需要再当前进程中唯一。
 
 ***public EventTask registerGroupedEvents(Object obj, int ... ids)***  
 Register to watch some self-defined events. Object is used as a identifier of a event group. Ids can be any integer you want.  
-注册监听自定义的任务。
+注册监听自定义的任务。此时id 可以是自定义的任意整数。
 
 ***public void unregister()***  
 Unregister to watch events.  
