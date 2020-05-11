@@ -12,6 +12,10 @@ allprojects {
     }
 }
 
+dependencies {
+    implementation 'com.iqiyi.taskmanager:taskmanager:1.3.5'
+}
+
 ```
 
 
