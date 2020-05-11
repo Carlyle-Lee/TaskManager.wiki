@@ -54,7 +54,7 @@ Declair that the task needs to be finished , when this statement is returned.
 
 
 @Unsafe : not fully tested.  
-***public static void waitForTaskWithTimeout(int taskId, int timeOutMillions)***
+***public static void waitForTaskWithTimeout(int taskId, int timeOutMillions)***  
 This api will wait for task to finish if task is running. But will not execute in current thread when timeout or when task is not started.
 
 ***public static void executeParallel(int timeout, Task... tasks)***  
@@ -62,6 +62,6 @@ Tasks will be enwrapped as ParallelTask to run; This statement will return only 
 任务将被封装为并发任务执行。方法将会在所有任务全部执行完成后或者超时后才返回。如果参数中只有一个Task，请不要使用此API。
 
 
-***public static void executeAsyncNow(Runnable runnable)***  
-Execute a runnable on background thread right now. This api will guarantee the runnable to be executed ASAP.
+***public static void executeAsyncNow(Runnable runnable)***    
+Execute a runnable on background thread right now. This api will guarantee the runnable to be executed ASAP.  
 API 保证此runnable 将立即执行。
