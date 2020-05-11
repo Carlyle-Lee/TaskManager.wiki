@@ -49,7 +49,7 @@ All tasks with the same group name , will be executed in FIFO order.
 所有的相同group name 的任务，将会按照FIFO顺序执行。
 
 ***public Task bind(Context context)***
-If "context " is instance of Activity, this task wiil be bound to Activity lifecircle. When activity is finished , task will be canceled & task record will be removed;  
+If "context " is instance of Activity, this task wiil be bound to Activity lifecycle. When activity is finished , task will be canceled & task record will be removed;  
 如果context 是Activity 实例，任务将会与Activity 生命周期绑定。当Activity 销毁的时候，如果任务没有执行，那么任务将被取消。任务记录也会被自动删除。
 
 ***public void post()***  
