@@ -23,11 +23,11 @@ ITracker 是TM的调试接口。设置Tracker后，可以开启debug crash 以�
 ***public TaskManagerConfig enableObjectReuse(boolean enable)*** new feature added in 1.3.5.  
 If object reuse is enabled , some of TM's object will be resued.  
 
-***public boolean isFullLogEnabled(boolean enable)***
+***public boolean isFullLogEnabled(boolean enable)***  
 If enabled, full log will be output to ITracker.  
 
 ***public TaskManagerConfig setWaitTimeCollectThreshold(int time)***  
-If any statement is waiting for a task to finish, for more than the threshold been setting, the waiting stack trace will be printed to ITracker.  
+If any statement is waiting for a task to finish for more than threshold time, the waiting stack trace will be printed to ITracker.  
 当等待任务完成的时间超出设定的阈值，代码阻塞位置的堆栈信息将会被打印到ITracker。
 
 ***public TaskManagerConfig setLowTaskPriorityTaskMaxWaitTime(int timeInms)***  
