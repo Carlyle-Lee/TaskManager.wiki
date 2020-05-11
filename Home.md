@@ -1,5 +1,6 @@
 Welcome to the TaskManager wiki!
 API
+* [TaskManagerConfig](https://github.com/iqiyi/TaskManager/wiki/TaskManagerConfig)
 * [Task](https://github.com/iqiyi/TaskManager/wiki/Task)
 * [EventTask](https://github.com/iqiyi/TaskManager/wiki/EventTask)
 * [TickTask](https://github.com/iqiyi/TaskManager/wiki/TickTask)
