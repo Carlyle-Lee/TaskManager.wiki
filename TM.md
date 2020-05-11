@@ -65,3 +65,9 @@ Tasks will be enwrapped as ParallelTask to run; This statement will return only 
 ***public static void executeAsyncNow(Runnable runnable)***    
 Execute a runnable on background thread right now. This api will guarantee the runnable to be executed ASAP.  
 API 保证此runnable 将立即执行。
+
+***public static void cancelTaskById(int taskId)***   
+Cancel a task by taskId;
+
+***public static void cancelTaskByToken(Object token)***  
+Cancel a task by token. Any task with such token will be cancled.
