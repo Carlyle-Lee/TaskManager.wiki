@@ -53,7 +53,7 @@ Declair that the task needs to be finished , when this statement is returned.
 申明需要taskId 对应的任务执行完成。如果任务没有执行，则任务在当前线程执行。如果任务已执行完成，则立即返回。如果任务正在执行，则等待任务执行完成。如果在等待超时后，任务还没有执行完成，则任务在当前线程直接执行。  
 
 
-@Unsafe : not fully tested.
+@Unsafe : not fully tested.  
 ***public static void waitForTaskWithTimeout(int taskId, int timeOutMillions)***
 This api will wait for task to finish if task is running. But will not execute in current thread when timeout or when task is not started.
 
