@@ -8,7 +8,8 @@ Register to watch some self-defined events. Object is used as a identifier of a 
 
 ***public void unregister()***  
 Unregister to watch events.  
-取消事件监听。
+取消事件监听。  
+
 Demo 1:
 ``` Java
 new EventTask(){
