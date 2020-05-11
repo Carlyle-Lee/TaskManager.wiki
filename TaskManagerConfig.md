@@ -20,7 +20,7 @@ To set default blocking time for API "TM.needTaskSync".
 ITracker is an interface for TM debug system.  If a tracker has been set , you can enable debug crash checking , critical log out put etc...  
 ITracker 是TM的调试接口。设置Tracker后，可以开启debug crash 以暴露验严重务逻辑问题，输出关键日志等等。
 
-***public TaskManagerConfig enableObjectReuse(boolean enable)***new feature added in 1.3.5.  
+***public TaskManagerConfig enableObjectReuse(boolean enable)*** new feature added in 1.3.5.  
 If object reuse is enabled , some of TM's object will be resued.  
 
 ***public boolean isFullLogEnabled(boolean enable)***
