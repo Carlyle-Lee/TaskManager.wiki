@@ -1,3 +1,8 @@
+### Release Note  
+[English](https://github.com/iqiyi/TaskManager/wiki/ReleaseNote-EN)
+[中文](https://github.com/iqiyi/TaskManager/wiki/ReleaseNote-EN)
+
+
 ### Quick Access：
 *We are now trying to release to jcenter. Right now you may access from bintray*
 ```  Java
