@@ -33,3 +33,4 @@ dependencies {
 * [TickTask](https://github.com/iqiyi/TaskManager/wiki/TickTask)
 * [ParallelTask](https://github.com/iqiyi/TaskManager/wiki/ParallelTask)
 * [TM](https://github.com/iqiyi/TaskManager/wiki/TM)
+* [RunnableTask](https://github.com/iqiyi/TaskManager/wiki/RunnableTask)
