@@ -1,6 +1,6 @@
 ### Release Note  
 [English](https://github.com/iqiyi/TaskManager/wiki/ReleaseNote-EN)  
-[中文](https://github.com/iqiyi/TaskManager/wiki/ReleaseNote-EN)
+[中文](https://github.com/iqiyi/TaskManager/wiki/ReleaseNote-CN)
 
 
 ### Quick Access：
