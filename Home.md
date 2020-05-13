@@ -10,6 +10,11 @@ dependencies {
 }
 
 ```
+![img](pic/task_class.png)
+![img](pic/task_apis.png)
+![img](pic/task_management.png)
+![img](pic/event_dispatch.png)
+
 
 ### API
 
