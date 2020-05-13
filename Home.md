@@ -4,26 +4,12 @@
 
 
 ### Quick Access：
-*We are now trying to release to jcenter. Right now you may access from bintray*
 ```  Java
-allprojects {
-    repositories {
-        maven {
-            url 'https://dl.bintray.com/iqiyi-shanghai/aar/'
-        }
-        google()
-        jcenter()
-        mavenCentral()
-    }
-}
-
 dependencies {
     implementation 'com.iqiyi.taskmanager:taskmanager:1.3.5'
 }
 
 ```
-
-
 
 ### API
 
