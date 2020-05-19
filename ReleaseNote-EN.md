@@ -1,6 +1,6 @@
 ## 1.3.7 *developing*
 * Code Optimise: new implemention of Thread pool.  
-## 1.3.6 *pre-release*  
+## 1.3.6 *released*  
 * Wiki suport.
 * fix bug for task "OrDelay".  
 ## 1.3.5 *released*
