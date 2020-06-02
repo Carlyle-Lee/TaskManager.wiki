@@ -10,6 +10,28 @@ dependencies {
 }
 
 ```
+
+###简单任务提交
+```Java
+        TM.postAsync(Runnable); // To run on background thread
+        TM.postAsyncDelay(Runnable);
+        TM.postSerial(Runnable  , String groupName);// Runnable of same group will run in FIFO order.
+        TM.postUI(Runnable); // To run on UI thread.
+        TM.postUIDelay(Runnable, int delay);// 
+
+//declair a new task to run on background thread.
+ new Task(){
+
+            @Override
+            public void doTask() {
+
+            }
+        }.postAsync();
+
+
+```
+
+
 ![img](pic/task_class.png)
 ![img](pic/task_apis.png)
 ![img](pic/task_management.png)
