@@ -34,6 +34,11 @@ If any statement is waiting for a task to finish for more than threshold time, t
 TM has supported dynamic task priority. It a task has been waiting for too long , the task priority will be changed, so that it can gain cpu time.  
 TM 支持了动态优先级，任务的优先级将随着等待时间的增加而升高。从而保证低优先级的任务也能得到CPU时间。
 
+:star2: `New API 1.3.7`      
+***public TaskManagerConfig setThreadPoolStrategy(int strategy)***  Added in 1.3.7.
+By default, new thread pool is used for TM tasks to provide a bettter performance. You may call setThreadPoolStrategy(ITaskManagerConfig.STRATEGY_POOL_EXECUTOR) to switch back to the former thread pool.  
+默认使用新的线程池。新线程池的可靠性正在验证中。可通过此方法切换到旧的线程池。
+
 ***public void initTaskManager(Application application)***  
 Config TaskManager.
 
