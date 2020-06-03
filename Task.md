@@ -62,7 +62,7 @@ If "context " is instance of Activity, this task wiil be bound to Activity lifec
 
 ***public void post()***  
 Post task to run , dont care with thread is going to run.   
-提交任务，不关系任务执行的线程。
+提交任务，不关心任务执行的线程。
 
 ***public void postUI()***  
 Post task to run on UI thread.  
