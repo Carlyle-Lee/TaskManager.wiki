@@ -11,7 +11,7 @@ dependencies {
 
 ```
 
-###简单任务提交
+### 简单任务提交
 ```Java
         TM.postAsync(Runnable); // To run on background thread
         TM.postAsyncDelay(Runnable);
@@ -31,6 +31,9 @@ dependencies {
 
 ```
 
+### Demo
+请参参考Demo 中的相关test 代码。例如 DependantTest、NeedSyncTest 等等。  
+Please refer to test files in demo for examples such as "DependantTest.java", "NeedSyncTest .java" , etc...
 
 ![img](pic/task_class.png)
 ![img](pic/task_apis.png)
