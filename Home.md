@@ -6,7 +6,7 @@
 ### Quick Access：
 ```  Java
 dependencies {
-    implementation 'com.iqiyi.taskmanager:taskmanager:1.3.5'
+    implementation 'com.iqiyi.taskmanager:taskmanager:1.3.7'
 }
 
 ```
