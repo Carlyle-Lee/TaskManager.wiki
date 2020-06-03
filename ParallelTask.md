@@ -10,9 +10,10 @@ Add a sub task to run;
 ***public ParallelTask addSubTask(Task task)***  
 Add a sub task to run;
 
+:zap:  `重要`  
 ***public void execute()***  
 Run parallel tasks. Current thread will wait for all children tasks to finish until the setting time-out is reached. (if timeOut < 0 , it will wait until all tasks finished.)
-
+执行全部之任务，子任务将会在子线程与当前线程中执行。此方法将会在全部子任务执行完成后或者设置的超时时间到达后才返回。
 
 ``` Java
 
