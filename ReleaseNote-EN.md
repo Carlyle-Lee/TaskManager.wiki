@@ -1,4 +1,4 @@
-## 1.3.7 *developing*
+## 1.3.7 *released*
 * Code Optimise: new implemention of Thread pool.  
 * Idle Run optimization.
 ## 1.3.6 *released*  
