@@ -6,9 +6,10 @@ Construct a new task with a specified task name;
 ***public Task(String name, int taskId)***  
 Construct a new task with a specified task name and an Id. Its better to use a resource id here.
 
+⚡ 
 ***public Task dependOn(int ... ids)***  
 Set this task to run after all tasks of the specified ids are finished;   
-为任务设置依赖关系。当参数指定的任务id对应的任务全部执行完成后，当前任务才可以执行。
+为任务设置依赖关系。当参数指定的任务id对应的任务全部执行完成后，当前任务才可以执行。id 最好在xml 中申明，或者使用id = genNewEventId 生成。不可使用自定义的id。多个任务id 为与依赖。需要等待参数中的全部的id对应的任务完成后，当前任务才能执行。
 
 ***public Task orDependOn(int ...ids)***  
 Same as 'dependOn', this task need to wait until all task (specified by the param ids ) to be finished . Each statement of "dependOn" makes 'Or logic'.   
@@ -36,6 +37,12 @@ new Task(){
 ***public Task delayAfter(int delayTime, int ...ids)***  
 Same as "dependOn", this task will be executed later in "delayTime" after  all tasks (specified by parameteres) are finished .   与"dependOn" 方法类似，当前任务将灰再参数指定的任务执行完成后，并等待一段事件后再执行。
 
+⚡ 
+***public Task enableIdleRun()***  
+Task will run when tm thread pool is not so busy while there is no other restrictions.  
+当任务处于可执行状态后（所有依赖的任务或者其他限制条件都已经满足），任务将在TM线程池比较空闲的时候执行。
+
+⚡ 
 ***public void executeSync(int ...ids)***  
 Task will be executed right after all task finished. (Will be executed in the thread where the last dependent task is finished.)  If it has no dependencies , task will be executed right now, in current thread.  
 任务将会再所有依赖任务中，最后一个完成的依赖任务的线程中立即执行。如果没有依赖任务，则会在当前线程中立即执行。
@@ -44,6 +51,7 @@ Task will be executed right after all task finished. (Will be executed in the th
 Same as "executeSync", if current running thread is not UI thread, this task will be posted to UI thread to run.  
 与“executeSync” 一致， 如果当前线程不是UI 线程，那么任务将会被抛到UI线程执行。
 
+⚡ 
 ***public void executeSerial(String goupName)***  
 All tasks with the same group name , will be executed in FIFO order.  
 所有的相同group name 的任务，将会按照FIFO顺序执行。
