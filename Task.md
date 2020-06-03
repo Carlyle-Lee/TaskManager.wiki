@@ -19,6 +19,7 @@ Same as 'dependOn', this task need to wait until all task (specified by the para
 1)  after task_1 & task_2 finished.  
 2)  or  after task_3 & task_4 finished;  
 3)  or after 2000ms;  
+4） Task will run in background thread.
 Different statement makes "Or Logic".   
 不同的语句之间构成‘或’逻辑。
 
