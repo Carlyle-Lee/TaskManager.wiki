@@ -1,3 +1,5 @@
+## 可多次重复执行的任务（A Task may run more than once）
+
 ***public EventTask registerEvents(int ... ids)***  
 Register to watch some global events. Event ids should be unique in current process.  
 注册监听全局事件。 事件id 需要再当前进程中唯一。
@@ -8,7 +10,12 @@ Register to watch some self-defined events. Object is used as a identifier of a 
 
 ***public void unregister()***  
 Unregister to watch events.  
-取消事件监听。  
+取消事件监听。 需要主动unregister或者通过bindActivity 自动unregister，否则可能发生内存泄漏。
+
+🌜 ***public void bind(Context context)***  
+Bind event task to Activity context , all events will be unregistered when activity is destroyed. 
+绑定EventTask 到Activity 生命周期。当Activity 销毁后，所有事件将被取消注册。
+暂不支持绑定到Fragment
 
 Demo 1:
 ``` Java
