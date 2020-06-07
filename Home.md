@@ -14,7 +14,7 @@ dependencies {
 ### 简单任务提交
 ```Java
         TM.postAsync(Runnable); // To run on background thread
-        TM.postAsyncDelay(Runnable);
+        TM.postAsyncDelay(Runnable, int);
         TM.postSerial(Runnable  , String groupName);// Runnable of same group will run in FIFO order.
         TM.postUI(Runnable); // To run on UI thread.
         TM.postUIDelay(Runnable, int delay);// 
