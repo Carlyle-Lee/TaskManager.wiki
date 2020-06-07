@@ -1,8 +1,9 @@
-### IdleTask
-@Unsafe need more test.  Modified in 1.3.6 to support new feature.
+### IdleTask: 闲时任务调度。默认给任务开启IdleRun模式。
+⚡  need more test.  Modified in 1.3.6 to support new feature.  
 
 Task will be running when idle. If IdleTask is declared to run on UI thread, this task will be running when UI thread is idle.  If this task is to run on background threads, this task will be running when TM thread pool is not so busy.  
 若把任务提交到主线程，任务将在主线程闲时执行。若把任务提交到子线程，任务将在TM线程池相对空闲的时候执行。
+大多数的idle task 场景需求，只需要在task.enableIdleRun 即可。当需要在主线程idle 时,一次执行多个idle 任务的时候，可使用IdleTask. 另外可参考：TaskManagerConfig.setIdleTaskOffset(int) 控制一次主线程idle 时，一次执行的任务数量。（详细说明见TaskManagerConfig.setIdleTaskOffset）
 
 ``` Java
 // post task to UI thread
