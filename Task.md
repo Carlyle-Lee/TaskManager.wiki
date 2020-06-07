@@ -19,7 +19,7 @@ Same as 'dependOn', this task need to wait until all task (specified by the para
 1)  after task_1 & task_2 finished.  
 2)  or  after task_3 & task_4 finished;  
 3)  or after 2000ms;  
-4） Task will run in background thread.
+4)  Task will run in background thread.
 Different statement makes "Or Logic".   
 不同的语句之间构成‘或’逻辑。
 
@@ -29,17 +29,32 @@ new Task(){
             public void doTask() {
                 // your task
             }
-        }.dependOn(R.id.task_1, R.id.task_2)
-         .orDependOn(R.id.task_3,R.id.task_4)
-         .orDelay(2000)
-         .postAsync();
+        }.dependOn(R.id.task_1, R.id.task_2) // 或者任务在 task1 与 task2 完成后执行
+         .orDependOn(R.id.task_3,R.id.task_4)// 或者任务在 task3 与 task4 完成后执行
+         .orDelay(2000)// 或者 任务在2000ms 后执行。
+         .postAsync();//提交任务到子线程执行
 ```
 
 ***public Task delayAfter(int delayTime, int ...ids)***  
 Same as "dependOn", this task will be executed later in "delayTime" after  all tasks (specified by parameteres) are finished .   与"dependOn" 方法类似，当前任务将灰再参数指定的任务执行完成后，并等待一段事件后再执行。
 
-⚡ 
-***public Task enableIdleRun()***  
+***public Task dependOn(Task ... tasks)***  
+```Java
+private void registerTask(Task task1, Task task2) {
+
+        new Task() {
+
+            @Override
+            public void doTask() {
+                //do sth
+            }
+        }.dependOn(task1, task2)
+                .postAsync();
+
+    }
+```
+
+⚡ ***public Task enableIdleRun()***  
 Task will run when tm thread pool is not so busy while there is no other restrictions.  
 当任务处于可执行状态后（所有依赖的任务或者其他限制条件都已经满足），任务将在TM线程池比较空闲的时候执行。
 
@@ -52,10 +67,22 @@ Task will be executed right after all task finished. (Will be executed in the th
 Same as "executeSync", if current running thread is not UI thread, this task will be posted to UI thread to run.  
 与“executeSync” 一致， 如果当前线程不是UI 线程，那么任务将会被抛到UI线程执行。
 
-⚡ 
-***public void executeSerial(String goupName)***  
+⚡ ***public void executeSerial(String goupName)*** 
 All tasks with the same group name , will be executed in FIFO order.  
-所有的相同group name 的任务，将会按照FIFO顺序执行。
+所有的相同group name 的任务，将会按照FIFO顺序执行。可用于替代HandlerThread 保证任务顺序执行。另，参考TM.cancelTaskByToken 移除任务。
+```Java
+TM.cancelTaskByToken("pingback");
+
+ new Task() {
+
+            @Override
+            public void doTask() {
+                //do sth
+            }
+        }.setToken("pingback")
+                .executeSerial("pingback");
+
+```
 
 ***public Task bind(Context context)***
 If "context " is instance of Activity, this task wiil be bound to Activity lifecycle. When activity is finished , task will be canceled & task record will be removed;  
