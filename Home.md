@@ -31,7 +31,7 @@ dependencies {
 
 ```
 
-#### 流式任务与数据转换  
+#### 流式任务与数据转换(dev: 1.4.0)  
 流式调用用途： 可以在方法调用返回流式调用对象，从而替代callback 的设计。
 ```Java
  LinkedList<LinkedList<String[]>> linl = new LinkedList<>();
