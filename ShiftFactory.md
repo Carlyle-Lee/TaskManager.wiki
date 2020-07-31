@@ -16,3 +16,22 @@ String dir ="/sdcard/";
                 .shiftT(value -> ShiftFactory.create(value.listFiles()))
                 .callAsync(value -> Log.d(TAG," do read file " + value));
 ```
+
+***public XXX preCal(YYYY)***  
+在任务执行前调用，并传入当前层数据的参数； 可以多次调用preCall，preCall 将按照FIFO调用。
+
+***public XXX afterCal(YYYY)***  
+在任务执行完之后调用，并传入当前层的数据参数。 可以多次调用afterCall，afterCall 按照FILO顺序执行。
+
+```Java
+ String dir ="/sdcard/";
+        TM.just(dir)
+                .shiftT(value -> ShiftFactory.just(new File(value)))
+                .shiftT(value -> ShiftFactory.create(value.listFiles()))
+                .preCall(value -> Log.d(TAG,"do sth before read file"))
+                .afterCall(value -> Log.d(TAG, "do sth after read file"))
+                .callAsync(value -> Log.d(TAG," do read file " + value));
+```
+
+
+
